@@ -23,3 +23,5 @@ elsewhere:
 ```sh
 OUTPUT_DIR=/tmp/out node main.ts
 ```
+
+Entered for [this make.fun bounty](https://make.fun/bounty/u-gemsen-how-i-actually-make-money-on-make-fun-6bff3e94).
